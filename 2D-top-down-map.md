@@ -1,1 +1,1 @@
-![](https://i.ibb.co/fHV16Wz/cave-creep-2dmap.png)
+![](https://i.ibb.co/jwvmX2D/cave-creep-2dmap-1.png)
