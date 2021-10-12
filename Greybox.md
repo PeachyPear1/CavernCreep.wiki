@@ -1,2 +1,2 @@
 ![](https://i.ibb.co/ZgDbJXt/caverncreepgreybox.png)
-This is the current greyboxed map of Cavern Creep based on the 2D top-down render in the 
+This is the current greyboxed map of Cavern Creep based on the 2D top-down render in the [2D top down map](https://github.com/PeachyPear1/CavernCreep/wiki/2D-top-down-map) page of the wiki.
