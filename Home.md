@@ -7,5 +7,6 @@ Please check out the following pages:
 * [Metrics](https://github.com/PeachyPear1/CavernCreep/wiki/Metrics)
 * [Overview and theme](https://github.com/PeachyPear1/MultiplayerQuakeMap/wiki/Overview-and-theme)
 * [Playtest 1](https://github.com/PeachyPear1/CavernCreep/wiki/Playtest-1)
+* [Playtest 2](https://github.com/PeachyPear1/CavernCreep/wiki/Playtest-2)
 
 Or, check out the table of contents to the right! -->
