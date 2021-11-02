@@ -8,4 +8,5 @@ Here are a view preview pictures:
 ![](https://i.ibb.co/h1VSpw0/preview2.png)
 <br>
 Here's a video of me explaining the map and reason behind my decisions:
-placeholder
+<br>
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=s-ycKoniHMw)](https://www.youtube.com/watch?v=s-ycKoniHMw)
