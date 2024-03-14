@@ -6,7 +6,7 @@ Please check out the following pages:
 * [Greybox](https://github.com/PeachyPear1/CavernCreep/wiki/Greybox)
 * [Greybox Iteration](https://github.com/PeachyPear1/CavernCreep/wiki/Greybox-Iteration)
 * [Lighting](https://github.com/PeachyPear1/CavernCreep/wiki/Lighting)
-* [Overview and theme](https://github.com/PeachyPear1/MultiplayerQuakeMap/wiki/Overview-and-theme)
+* [Overview and Theme](https://github.com/PeachyPear1/MultiplayerQuakeMap/wiki/Overview-and-theme)
 * [Playtest 1](https://github.com/PeachyPear1/CavernCreep/wiki/Playtest-1)
 * [Playtest 2](https://github.com/PeachyPear1/CavernCreep/wiki/Playtest-2)
 * [Playtest 3](https://github.com/PeachyPear1/CavernCreep/wiki/Playtest-3)
