@@ -1,7 +1,7 @@
 Welcome to the Cavern Creep wiki!
 
 Please check out the following pages:
-* [2D top down map](https://github.com/PeachyPear1/MultiplayerQuakeMap/wiki/2D-top-down-map)
+* [2D Top Down Map](https://github.com/PeachyPear1/MultiplayerQuakeMap/wiki/2D-top-down-map)
 * [Final Walkthrough](https://github.com/PeachyPear1/CavernCreep/wiki/Final-Walkthrough)
 * [Greybox](https://github.com/PeachyPear1/CavernCreep/wiki/Greybox)
 * [Greybox Iteration](https://github.com/PeachyPear1/CavernCreep/wiki/Greybox-Iteration)
